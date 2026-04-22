@@ -1,0 +1,31 @@
+inspection_id,container_id,port_id,inspection_date,inspector_name,result,notes
+1,146,1,2018-07-11 04:03:41,Anna Flores,pass,"Minor damage noted, approved for transit"
+2,41,1,2018-02-24 12:21:43,Tracy Martin,hold,"Routine inspection, no issues"
+3,70,2,2018-06-15 12:23:30,David Garrett,hold,"Contents verified, sealed"
+4,125,2,2018-11-26 08:05:08,Emily Hunter,fail,Container held for further inspection
+5,56,1,2018-04-30 10:37:06,Jason Dean,fail,"Contents verified, sealed"
+6,29,2,2018-02-03 11:25:23,William Carroll,hold,
+7,125,2,2018-11-15 03:00:14,Dustin Williams,pass,"Minor damage noted, approved for transit"
+8,102,1,2018-07-16 03:13:26,Katherine Snyder,pass,"Minor damage noted, approved for transit"
+9,78,1,2018-05-15 17:18:22,Michael Stephens,pass,Container held for further inspection
+10,75,2,2018-01-18 01:28:26,Sara Dunn,pass,"Routine inspection, no issues"
+11,128,2,2018-03-20 03:55:00,Karen Navarro,pass,"Minor damage noted, approved for transit"
+12,98,1,2018-09-23 04:16:15,Craig Fields,hold,
+13,91,1,2018-11-26 21:58:01,Angela Brown,fail,"Routine inspection, no issues"
+14,112,1,2018-05-07 11:28:07,Summer Gardner,fail,"Routine inspection, no issues"
+15,81,2,2018-09-28 02:52:39,Susan Brewer,hold,"Contents verified, sealed"
+16,107,2,2018-12-04 14:50:44,Jodi Murphy,pass,"Contents verified, sealed"
+17,6,2,2018-06-14 00:50:11,Margaret Williams,pass,
+18,118,2,2018-02-27 20:41:29,Laura Snyder,pass,"Contents verified, sealed"
+19,28,1,2018-11-26 13:51:27,Dakota Thompson,fail,
+20,103,1,2018-05-02 22:45:05,Frances Flores,fail,Container held for further inspection
+21,87,1,2018-01-30 12:48:13,Maria Foley,fail,"Minor damage noted, approved for transit"
+22,20,1,2018-05-20 02:27:07,Taylor Moore,hold,
+23,50,2,2018-06-30 09:28:12,Julie Nicholson,fail,"Minor damage noted, approved for transit"
+24,61,1,2018-07-12 08:22:07,Anne Gordon,pass,Container held for further inspection
+25,51,1,2018-05-01 01:06:02,Kyle Chavez,hold,"Minor damage noted, approved for transit"
+26,20,1,2018-12-09 17:19:29,Gary Jenkins,hold,"Contents verified, sealed"
+27,119,2,2018-06-06 09:20:08,Brandon Garcia,hold,
+28,83,2,2018-02-03 13:58:03,Anthony Mclaughlin,pass,"Contents verified, sealed"
+29,18,2,2018-06-04 17:02:02,Anthony Gomez DDS,fail,Container held for further inspection
+30,71,1,2018-06-22 22:29:47,Emily Fisher,fail,

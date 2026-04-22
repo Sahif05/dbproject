@@ -1,0 +1,25 @@
+# Environment
+.env
+.env.*
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.python-version
+
+# Virtual environment
+.venv/
+
+# Raw Kaggle datasets (large, re-downloadable)
+data/datasets/
+
+# Claude Code
+.claude/
+
+# uv
+.uv/
