@@ -19,11 +19,8 @@ SELECT
     ves.vessel_name,
     COUNT(*) AS total_completed_voyages,
     SUM(CASE WHEN v.actual_arrival <= v.scheduled_arrival THEN 1 ELSE 0 END) AS on_time,
-    SUM(CASE WHEN v.actual_arrival >  v.scheduled_arrival THEN 1 ELSE 0 END) AS delayed,
-    ROUND(
-        100.0 * SUM(CASE WHEN v.actual_arrival <= v.scheduled_arrival THEN 1 ELSE 0 END) 
-        / COUNT(*), 
-    2) AS on_time_percentage
+    SUM(CASE WHEN v.actual_arrival > v.scheduled_arrival THEN 1 ELSE 0 END) AS delayed_count,
+    ROUND(100.0 * SUM(CASE WHEN v.actual_arrival <= v.scheduled_arrival THEN 1 ELSE 0 END) / COUNT(*), 2) AS on_time_percentage
 FROM Voyage v
 JOIN Vessel ves ON v.vessel_id = ves.vessel_id
 WHERE v.actual_arrival IS NOT NULL
